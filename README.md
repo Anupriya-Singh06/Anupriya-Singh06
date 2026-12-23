@@ -1,23 +1,65 @@
-# Hi, I'm Anupriya Singh 👋
+# Hi there, I'm Anupriya Singh 👋
 
-### Aspiring Java Full Stack Developer
+### 💻 Aspiring Java Full Stack Developer | Software Engineer
 
-- 🌱 Currently learning Core Java, OOPs and Spring Boot.
+I'm passionate about building real-world applications and developing my problem-solving skills.
+
+- 🌱 Learning Core Java, OOPs, Collections and Spring Boot.
 - 💻 Building Java Full Stack projects.
 - 🤖 Exploring AI integration with web applications.
-- 🗄️ Learning PostgreSQL, MySQL and database management.
-- 🚀 Focused on improving problem-solving and development skills.
-- 🎯 Goal: Become a skilled Software Engineer.
+- 🗄️ Working with PostgreSQL and MySQL.
+- 🎯 Preparing for Software Engineering opportunities.
 
-### Tech Stack
+### 🛠️ Technical Skills
 
-- **Languages:** Java, JavaScript, HTML, CSS
-- **Backend:** Spring Boot, JDBC, REST APIs
-- **Frontend:** React, HTML, CSS, JavaScript
-- **Database:** PostgreSQL, MySQL
-- **Tools:** Git, GitHub, VS Code, IntelliJ IDEA, Docker
+**Languages**
+- Java
+- JavaScript
+- HTML5
+- CSS3
 
-### Connect With Me
+**Backend Development**
+- Spring Boot
+- JDBC
+- REST APIs
+
+**Frontend Development**
+- React
+- HTML
+- CSS
+- JavaScript
+
+**Database**
+- PostgreSQL
+- MySQL
+
+**Tools**
+- Git & GitHub
+- VS Code
+- IntelliJ IDEA
+- Docker
+
+### 🚀 Featured Projects
+
+| Project | Technologies |
+|---|---|
+| Amazon Clone | HTML, CSS |
+| Expense Tracker | Java |
+| Customer Management | Java (verify project stack) |
+
+### 📚 Currently Learning
+
+- Advanced Java
+- Spring Boot and Hibernate
+- REST API Development
+- Database Design
+- Data Structures and Algorithms
+- AI Integration
+
+### 🎯 My Goal
+
+To become a skilled Java Full Stack Developer by building practical applications and continuously improving my technical skills.
+
+### 🤝 Connect With Me
 
 - GitHub: https://github.com/Anupriya-Singh06
-
