@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Anupriya Singh 👋
 
-<!--
-**Anupriya-Singh06/Anupriya-Singh06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Java Full Stack Developer
 
-Here are some ideas to get you started:
+- 🌱 Currently learning Core Java, OOPs and Spring Boot.
+- 💻 Building Java Full Stack projects.
+- 🤖 Exploring AI integration with web applications.
+- 🗄️ Learning PostgreSQL, MySQL and database management.
+- 🚀 Focused on improving problem-solving and development skills.
+- 🎯 Goal: Become a skilled Software Engineer.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech Stack
+
+- **Languages:** Java, JavaScript, HTML, CSS
+- **Backend:** Spring Boot, JDBC, REST APIs
+- **Frontend:** React, HTML, CSS, JavaScript
+- **Database:** PostgreSQL, MySQL
+- **Tools:** Git, GitHub, VS Code, IntelliJ IDEA, Docker
+
+### Connect With Me
+
+- GitHub: https://github.com/Anupriya-Singh06
+
